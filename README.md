@@ -28,7 +28,9 @@ Se ainda não possui, instale:
 ```bash
 git clone https://github.com/fredericmenezes/flowshop-bks-zenodo.git
 cd flowshop-bks-zenodo
-uv add requests
+
+# Adiciona as dependências de download e de análise de dados
+uv add requests pandas jupyter ipykernel
 ```
 
 ### 3. Baixar os Arquivos do Zenodo
